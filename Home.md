@@ -10,7 +10,9 @@ This service was setup by @samspycher but after a year it had only been used for
 > 
 > Nearly all of these links are outdated (if any are still needed I could setup a simple redirect on Cloudflare?). @simon is it OK to clean-up :wastebasket: - this and it’s related services (Github Fork/PlanetScale DB/Upstash DB/Vercel FE)
 
-2024-04-11 @mountainash deleted the Planetscale DB, UpStash DB and Vercel project, and added this log to the Wiki https://meet.ginetta.net/simon was setup as a short URL to Simon's new booking URL directly on Cloudflare.
+## 2024-04-11
+
+@mountainash deleted the Planetscale DB, UpStash DB and Vercel project, and added this log to the Wiki https://meet.ginetta.net/simon was setup as a short URL to Simon's new booking URL directly on Cloudflare.
 
 **Replacement Suggestion:** https://github.com/yusukebe/url-shortener
 
